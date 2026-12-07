@@ -1,17 +1,30 @@
+
+# Python environments
 .venv/
 venv/
 __pycache__/
 *.py[cod]
-*$py.class
 *.egg-info/
 dist/
 build/
 .pytest_cache/
 
+# Environment variables and credentials
 .env
+.env.*
+!.env.example
 *.pem
 
+# Generated data and checkpoints
 data/
 checkpoints/
+backups/
 logs/
+
+# Airflow local files
 airflow/
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
