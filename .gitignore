@@ -22,7 +22,10 @@ backups/
 logs/
 
 # Airflow local files
-airflow/
+airflow/.env
+airflow/logs/
+airflow/config/
+airflow/plugins/
 
 # IDE and operating system files
 .vscode/
