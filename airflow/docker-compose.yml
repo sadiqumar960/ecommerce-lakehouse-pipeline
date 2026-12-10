@@ -12,6 +12,7 @@ x-airflow-common: &airflow-common
     AIRFLOW__SCHEDULER__PARSING_PROCESSES: "1"
   volumes:
     - ../dags:/opt/airflow/dags
+    - ../data:/opt/airflow/data:ro
     - ./logs:/opt/airflow/logs
     - ./config:/opt/airflow/config
     - ./plugins:/opt/airflow/plugins
